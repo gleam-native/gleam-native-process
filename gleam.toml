@@ -1,0 +1,7 @@
+name = "gleam_process"
+version = "1.0.0"
+target = "native"
+description = "Processes, subjects, and selectors for the Gleam native target"
+
+[dependencies]
+gleam_stdlib = { path = "../gleam-native-stdlib" }
